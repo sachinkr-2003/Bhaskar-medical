@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  --color-brand-950: #083b1e;
+  --color-brand-900: #0b4f29;
+  --color-brand-800: #116134;
+  --color-brand-700: #14723d;
+  --color-brand-600: #168c48;
+  --color-brand-500: #1ca653;
+  --color-brand-100: #dcfce7;
+  --color-brand-50: #edf9f1;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.premium-card {
+  box-shadow:
+    0 1px 2px rgba(11, 79, 41, 0.04),
+    0 10px 28px -12px rgba(11, 79, 41, 0.1);
+}
+
+.premium-card-hover {
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease;
+}
+
+.premium-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 4px 10px rgba(11, 79, 41, 0.06),
+    0 20px 38px -14px rgba(11, 79, 41, 0.18);
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf9f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #168c48;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0b4f29;
+}

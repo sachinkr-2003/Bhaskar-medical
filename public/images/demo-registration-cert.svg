@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 620">
+  <defs>
+    <linearGradient id="certBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F6FBF8"/>
+    </linearGradient>
+    <linearGradient id="certGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B48A2C"/>
+      <stop offset="50%" stop-color="#E4C167"/>
+      <stop offset="100%" stop-color="#B48A2C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Certificate Paper -->
+  <rect width="880" height="620" rx="16" fill="url(#certBg)"/>
+  <rect x="18" y="18" width="844" height="584" rx="12" fill="none" stroke="#0B4F29" stroke-width="4"/>
+  <rect x="28" y="28" width="824" height="564" rx="8" fill="none" stroke="url(#certGold)" stroke-width="2"/>
+
+  <!-- Subtle Diagonal DEMO Watermark -->
+  <g transform="translate(440 330) rotate(-22)" opacity="0.08">
+    <text x="0" y="0" text-anchor="middle" font-family="sans-serif" font-size="78" font-weight="800" fill="#0B4F29">SAMPLE DEMO</text>
+  </g>
+
+  <!-- Top Header Emblem -->
+  <circle cx="440" cy="86" r="34" fill="#0B532A"/>
+  <path d="M432 66h16v12h12v16h-12v12h-16V94h-12V78h12V66Z" fill="#FFFFFF"/>
+
+  <text x="440" y="146" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2.5" fill="#15803D">
+    RETAIL DRUG LICENCE &amp; PHARMACIST REGISTRATION (DEMO)
+  </text>
+  <text x="440" y="180" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#0F172A">
+    Certificate of Pharmacy Registration
+  </text>
+  <line x1="210" y1="196" x2="670" y2="196" stroke="url(#certGold)" stroke-width="2"/>
+
+  <!-- Certificate Body Box -->
+  <rect x="64" y="220" width="752" height="248" rx="12" fill="#FFFFFF" stroke="#DCFCE7" stroke-width="2"/>
+
+  <!-- Left Column Fields -->
+  <text x="92" y="254" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">MEDICAL STORE NAME</text>
+  <text x="92" y="276" font-family="sans-serif" font-size="17" font-weight="800" fill="#0B4F29">City Care Medical Store</text>
+
+  <text x="92" y="314" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">DRUG LICENCE NUMBER (FORM 20 &amp; 21)</text>
+  <text x="92" y="336" font-family="monospace" font-size="16" font-weight="700" fill="#0F172A">UP-LKO-20-21/2024/004819</text>
+
+  <text x="92" y="374" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">LICENCE HOLDER NAME</text>
+  <text x="92" y="396" font-family="sans-serif" font-size="15" font-weight="700" fill="#0F172A">Rajeshwar Prasad Verma</text>
+
+  <text x="92" y="432" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">STORE PREMISES ADDRESS</text>
+  <text x="92" y="452" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">123 MG Road, Hazratganj, Lucknow, UP - 226001</text>
+
+  <!-- Vertical Divider -->
+  <line x1="468" y1="242" x2="468" y2="446" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Right Column Fields -->
+  <text x="496" y="254" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">REGISTERED PHARMACIST</text>
+  <text x="496" y="276" font-family="sans-serif" font-size="17" font-weight="800" fill="#0B4F29">Dr. Arvind Kumar (B.Pharm)</text>
+
+  <text x="496" y="314" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">PHARMACY COUNCIL REG. NUMBER</text>
+  <text x="496" y="336" font-family="monospace" font-size="16" font-weight="700" fill="#0F172A">UPPC-REG-48219</text>
+
+  <text x="496" y="374" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">REGISTERING COUNCIL</text>
+  <text x="496" y="396" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Uttar Pradesh Pharmacy Council</text>
+
+  <text x="496" y="432" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">VALIDITY &amp; STATUS</text>
+  <text x="496" y="452" font-family="sans-serif" font-size="13" font-weight="700" fill="#15803D">Active • Valid Till 31 Dec 2029 (Demo)</text>
+
+  <!-- Official Demo Stamp & Signatures -->
+  <g transform="translate(175 530)">
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#15803D" stroke-width="2.5" stroke-dasharray="4 2"/>
+    <circle cx="0" cy="0" r="32" fill="#ECFDF5" stroke="#15803D" stroke-width="1.5"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#0B4F29">VERIFIED</text>
+    <text x="0" y="10" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#15803D">DEMO SEAL</text>
+  </g>
+
+  <text x="440" y="534" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#64748B">
+    Public Display Copy — For Verification &amp; Demonstration Purposes Only
+  </text>
+
+  <line x1="620" y1="534" x2="800" y2="534" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="710" y="554" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#334155">
+    Licensing Authority (Demo)
+  </text>
+</svg>
